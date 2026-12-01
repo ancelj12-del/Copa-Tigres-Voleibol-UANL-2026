@@ -49,6 +49,13 @@ h2{color:var(--navy);font-size:36px;margin:8px 0 14px}
 .schedule{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:25px}
 .schedule article{background:#ffffff12;border:1px solid #ffffff30;padding:22px;border-radius:10px}
 .schedule strong{font-size:23px;color:var(--gold)}
+.venue-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px;align-items:stretch;margin-top:28px}
+.venue-info{display:grid;gap:12px}
+.venue-item{background:#ffffff12;border:1px solid #ffffff30;border-radius:9px;padding:17px 20px}
+.venue-item span{display:block;color:var(--gold);font-size:12px;font-weight:bold;letter-spacing:1px}
+.venue-item strong{font-size:19px;color:white}
+.venue-photo{width:100%;height:100%;min-height:330px;object-fit:cover;border-radius:12px}
+.venue-caption{font-size:12px;color:#cbd5e5;margin-top:8px}
 .documents{background:white}
 .doc{border:1px solid #dce2ec;border-radius:10px;margin:22px 0;overflow:hidden}
 .doc-info{padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
@@ -66,6 +73,8 @@ footer strong{color:var(--gold)}
  .intro{grid-template-columns:1fr}
  .team-grid{grid-template-columns:repeat(2,1fr)}
  .cards,.schedule{grid-template-columns:1fr}
+ .venue-layout{grid-template-columns:1fr}
+ .venue-photo{min-height:240px}
 }
 @media(max-width:500px){
  header{padding:15px 5%}
@@ -129,7 +138,6 @@ footer strong{color:var(--gold)}
 <div class="team"><div class="emoji">🐾</div><h3>FCB</h3><p>Cacomixtle</p></div>
 <div class="team"><div class="emoji">🦜</div><h3>FAV</h3><p>Tucán</p></div>
 </div>
-<p style="font-size:12px;color:#65718a">Los emojis son representaciones gráficas de las mascotas, no escudos oficiales.</p>
 </section>
 
 <section id="participacion">
@@ -145,12 +153,17 @@ footer strong{color:var(--gold)}
 
 <section class="dark" id="programa">
 <div class="kicker">DÍA DEL EVENTO</div>
-<h2>Una jornada de voleibol</h2>
-<p>Miércoles 9 de diciembre de 2026 · Gimnasio Cayetano, Facultad de Organización Deportiva.</p>
-<div class="schedule">
-<article><strong>9:00 a. m.</strong><p>Inicio de actividades y recepción de equipos.</p></article>
-<article><strong>Durante el día</strong><p>Desarrollo de la competencia de voleibol de sala.</p></article>
-<article><strong>5:00 p. m.</strong><p>Cierre de la jornada deportiva.</p></article>
+<h2>Sede, fecha y horario</h2>
+<div class="venue-layout">
+<div class="venue-info">
+<div class="venue-item"><span>SEDE</span><strong>Gimnasio Ing. Cayetano Garza</strong><p>Facultad de Organización Deportiva, Ciudad Universitaria, San Nicolás de los Garza, Nuevo León.</p></div>
+<div class="venue-item"><span>FECHA</span><strong>Miércoles 9 de diciembre de 2026</strong></div>
+<div class="venue-item"><span>HORARIO</span><strong>9:00 a. m. – 5:00 p. m.</strong><p>Recepción de equipos, desarrollo de partidos y cierre de la jornada.</p></div>
+</div>
+<div>
+<img class="venue-photo" src="https://guerrerosfod.net/wp-content/uploads/2026/02/VBSALA-4177-1024x683.jpg" alt="Partido de voleibol en el Gimnasio Cayetano Garza">
+<p class="venue-caption">Gimnasio Cayetano Garza · Fotografía: Guerreros FOD.</p>
+</div>
 </div>
 </section>
 
@@ -164,7 +177,7 @@ footer strong{color:var(--gold)}
 <div><h3>01. Convocatoria oficial</h3><p>Información, requisitos y disposiciones del torneo.</p></div>
 <a class="download" href="documentos/Convocatoria_AJCV.docx" download>DESCARGAR WORD ↓</a>
 </div>
-<div class="preview"><iframe title="Convocatoria" src="https://docs.google.com/gview?embedded=1&url=https://raw.githubusercontent.com/ancelj12-del/Copa-Tigres-Voleibol-UANL-2026/main/documentos/Convocatoria_AJCV.docx"></iframe></div>
+<div class="preview"><iframe title="Convocatoria" src="https://view.officeapps.live.com/op/embed.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fancelj12-del%2FCopa-Tigres-Voleibol-UANL-2026%2Fmain%2Fdocumentos%2FConvocatoria_AJCV.docx"></iframe></div>
 </div>
 
 <div class="doc">
@@ -180,7 +193,7 @@ footer strong{color:var(--gold)}
 <div><h3>03. Resultados y concentración de datos</h3><p>Libro de Excel con información de los equipos y resultados.</p></div>
 <a class="download" href="documentos/PIA_Resultados_AJCV%20.xlsx" download>DESCARGAR EXCEL ↓</a>
 </div>
-<div class="preview"><iframe title="Resultados" src="https://docs.google.com/gview?embedded=1&url=https://raw.githubusercontent.com/ancelj12-del/Copa-Tigres-Voleibol-UANL-2026/main/documentos/PIA_Resultados_AJCV%20.xlsx"></iframe></div>
+<div class="preview"><iframe title="Resultados" src="https://view.officeapps.live.com/op/embed.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fancelj12-del%2FCopa-Tigres-Voleibol-UANL-2026%2Fmain%2Fdocumentos%2FPIA_Resultados_AJCV%2520.xlsx"></iframe></div>
 </div>
 
 <div class="doc">
@@ -188,7 +201,7 @@ footer strong{color:var(--gold)}
 <div><h3>04. Constancias de participación</h3><p>Archivo Word con las 64 constancias de los participantes.</p></div>
 <a class="download" href="documentos/Constancias_Participacion_AJCV.docx" download>DESCARGAR WORD ↓</a>
 </div>
-<div class="preview"><iframe title="Constancias" src="https://docs.google.com/gview?embedded=1&url=https://raw.githubusercontent.com/ancelj12-del/Copa-Tigres-Voleibol-UANL-2026/main/documentos/Constancias_Participacion_AJCV.docx"></iframe></div>
+<div class="preview"><iframe title="Constancias" src="https://view.officeapps.live.com/op/embed.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fancelj12-del%2FCopa-Tigres-Voleibol-UANL-2026%2Fmain%2Fdocumentos%2FConstancias_Participacion_AJCV.docx"></iframe></div>
 </div>
 
 <div class="downloads-extra">
