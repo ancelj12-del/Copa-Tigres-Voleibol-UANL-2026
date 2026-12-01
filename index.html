@@ -1,1 +1,209 @@
 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Copa Tigres de Voleibol UANL 2026</title>
+<style>
+:root {
+  --navy:#101b35; --blue:#174a8b; --teal:#00a6a6;
+  --gold:#f2b84b; --light:#f4f6fa;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;background:var(--light);color:#17233b;line-height:1.6}
+header{background:var(--navy);color:white;padding:16px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+header strong{font-size:18px}
+header strong span{color:var(--gold)}
+nav{display:flex;gap:16px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:13px;font-weight:bold}
+nav a:hover{color:var(--gold)}
+.hero{min-height:540px;padding:85px 8%;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#101b35ed,#101b3580),url('https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-content{max-width:750px}
+.eyebrow{color:var(--gold);font-weight:bold;letter-spacing:3px;font-size:13px}
+.hero h1{font-size:clamp(40px,7vw,72px);line-height:1.02;margin:18px 0}
+.hero h1 span{color:var(--gold)}
+.hero p{font-size:18px;max-width:620px;color:#e3eaf5}
+.btn{display:inline-block;background:var(--gold);color:var(--navy);padding:12px 19px;border-radius:5px;text-decoration:none;font-weight:bold;margin-top:15px}
+section{padding:70px 8%}
+h2{color:var(--navy);font-size:36px;margin:8px 0 14px}
+.kicker{color:var(--teal);font-weight:bold;letter-spacing:2px;font-size:12px}
+.intro{display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:center}
+.highlight{background:var(--navy);color:white;padding:28px;border-radius:12px}
+.highlight strong{color:var(--gold);font-size:30px}
+.teams{background:white}
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+.team{background:var(--light);padding:20px;border-radius:10px;border-top:4px solid var(--teal)}
+.team .emoji{font-size:36px}
+.team h3{margin:8px 0 0;color:var(--navy)}
+.team p{margin:0;color:#65718a;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:25px}
+.card{background:white;padding:22px;border-radius:10px;border-top:4px solid var(--gold)}
+.card h3{color:var(--navy);margin:6px 0}
+.card p{margin:0;color:#65718a}
+.dark{background:var(--navy);color:white}
+.dark h2{color:white}
+.dark .kicker{color:var(--gold)}
+.dark p{color:#dce5f2}
+.schedule{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:25px}
+.schedule article{background:#ffffff12;border:1px solid #ffffff30;padding:22px;border-radius:10px}
+.schedule strong{font-size:23px;color:var(--gold)}
+.documents{background:white}
+.doc{border:1px solid #dce2ec;border-radius:10px;margin:22px 0;overflow:hidden}
+.doc-info{padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.doc-info h3{margin:0;color:var(--navy)}
+.doc-info p{margin:3px 0;color:#65718a;font-size:14px}
+.download{background:var(--blue);color:white;text-decoration:none;padding:10px 14px;border-radius:5px;font-weight:bold;font-size:13px}
+.preview{background:#e9edf4;border-top:1px solid #dce2ec}
+.preview iframe{width:100%;height:520px;border:0;background:white}
+.preview.pdf iframe{height:650px}
+.downloads-extra{background:var(--light);padding:22px;border-radius:10px;margin-top:35px}
+.downloads-extra a{display:inline-block;margin:8px 18px 0 0;color:var(--blue);font-weight:bold}
+footer{background:#0a1226;color:#cbd5e5;text-align:center;padding:30px}
+footer strong{color:var(--gold)}
+@media(max-width:800px){
+ .intro{grid-template-columns:1fr}
+ .team-grid{grid-template-columns:repeat(2,1fr)}
+ .cards,.schedule{grid-template-columns:1fr}
+}
+@media(max-width:500px){
+ header{padding:15px 5%}
+ nav{gap:10px}
+ nav a{font-size:11px}
+ section{padding:55px 6%}
+ .hero{padding:65px 6%}
+ .team-grid{grid-template-columns:1fr 1fr}
+ .preview iframe{height:380px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<strong>UANL <span>·</span> COPA TIGRES 2026</strong>
+<nav>
+<a href="#torneo">TORNEO</a>
+<a href="#facultades">FACULTADES</a>
+<a href="#participacion">PARTICIPACIÓN</a>
+<a href="#programa">PROGRAMA</a>
+<a href="#documentos">DOCUMENTOS</a>
+</nav>
+</header>
+
+<div class="hero">
+<div class="hero-content">
+<div class="eyebrow">UNIVERSIDAD AUTÓNOMA DE NUEVO LEÓN · FOD</div>
+<h1>COPA TIGRES<br><span>DE VOLEIBOL</span><br>UANL 2026</h1>
+<p>Ocho facultades, una cancha y el espíritu de competencia universitaria. Una jornada dedicada al voleibol de sala, la convivencia y el trabajo en equipo.</p>
+<a class="btn" href="#documentos">CONSULTAR DOCUMENTOS</a>
+</div>
+</div>
+
+<section id="torneo">
+<div class="intro">
+<div>
+<div class="kicker">LA COMPETENCIA</div>
+<h2>El deporte nos une.</h2>
+<p>La Copa Tigres de Voleibol UANL 2026 es un evento universitario de voleibol de sala que reúne a representativos de ocho facultades en una jornada de convivencia, participación y competencia.</p>
+<p>El torneo se desarrolla en categoría mixta y busca fomentar la actividad física, el juego limpio, el trabajo en equipo y la identidad universitaria.</p>
+</div>
+<div class="highlight">
+<strong>8 facultades</strong>
+<p>Una experiencia deportiva para fortalecer la convivencia entre la comunidad universitaria.</p>
+</div>
+</div>
+</section>
+
+<section class="teams" id="facultades">
+<div class="kicker">REPRESENTATIVOS UNIVERSITARIOS</div>
+<h2>Facultades participantes</h2>
+<p>Ocho equipos representan a sus facultades y comparten la pasión por el deporte.</p>
+<div class="team-grid">
+<div class="team"><div class="emoji">🐻</div><h3>FIME</h3><p>Oso</p></div>
+<div class="team"><div class="emoji">🐯</div><h3>FOD</h3><p>Tigre</p></div>
+<div class="team"><div class="emoji">🐘</div><h3>FACPYA</h3><p>Elefante Dante</p></div>
+<div class="team"><div class="emoji">🦉</div><h3>FACDYC</h3><p>Lechuza</p></div>
+<div class="team"><div class="emoji">🪽</div><h3>FARQ</h3><p>Pegaso</p></div>
+<div class="team"><div class="emoji">🦫</div><h3>FIC</h3><p>Castor</p></div>
+<div class="team"><div class="emoji">🐾</div><h3>FCB</h3><p>Cacomixtle</p></div>
+<div class="team"><div class="emoji">🦜</div><h3>FAV</h3><p>Tucán</p></div>
+</div>
+<p style="font-size:12px;color:#65718a">Los emojis son representaciones gráficas de las mascotas, no escudos oficiales.</p>
+</section>
+
+<section id="participacion">
+<div class="kicker">INFORMACIÓN GENERAL</div>
+<h2>Participación y modalidad</h2>
+<p>La convocatoria contempla ocho equipos universitarios en categoría mixta.</p>
+<div class="cards">
+<div class="card"><h3>🏐 Voleibol de sala</h3><p>Competencia en cancha cubierta, bajo la modalidad de voleibol de sala.</p></div>
+<div class="card"><h3>👥 Equipos mixtos</h3><p>Ocho equipos con ocho participantes cada uno: 64 jugadores en total.</p></div>
+<div class="card"><h3>⚖️ Integración</h3><p>Se establece la participación mínima de dos jugadores de cada sexo en cancha durante el juego.</p></div>
+</div>
+</section>
+
+<section class="dark" id="programa">
+<div class="kicker">DÍA DEL EVENTO</div>
+<h2>Una jornada de voleibol</h2>
+<p>Miércoles 9 de diciembre de 2026 · Gimnasio Cayetano, Facultad de Organización Deportiva.</p>
+<div class="schedule">
+<article><strong>9:00 a. m.</strong><p>Inicio de actividades y recepción de equipos.</p></article>
+<article><strong>Durante el día</strong><p>Desarrollo de la competencia de voleibol de sala.</p></article>
+<article><strong>5:00 p. m.</strong><p>Cierre de la jornada deportiva.</p></article>
+</div>
+</section>
+
+<section class="documents" id="documentos">
+<div class="kicker">MATERIAL DEL EVENTO</div>
+<h2>Documentos</h2>
+<p>Consulta las vistas previas y descarga los archivos correspondientes al proyecto.</p>
+
+<div class="doc">
+<div class="doc-info">
+<div><h3>01. Convocatoria oficial</h3><p>Información, requisitos y disposiciones del torneo.</p></div>
+<a class="download" href="documentos/Convocatoria_AJCV.docx" download>DESCARGAR WORD ↓</a>
+</div>
+<div class="preview"><iframe title="Convocatoria" src="https://docs.google.com/gview?embedded=1&url=https://raw.githubusercontent.com/ancelj12-del/Copa-Tigres-Voleibol-UANL-2026/main/documentos/Convocatoria_AJCV.docx"></iframe></div>
+</div>
+
+<div class="doc">
+<div class="doc-info">
+<div><h3>02. Póster de difusión</h3><p>Diseño promocional del evento en PDF.</p></div>
+<a class="download" href="documentos/PIA_Poster_AJCV.pdf" download>DESCARGAR PDF ↓</a>
+</div>
+<div class="preview pdf"><iframe title="Póster" src="documentos/PIA_Poster_AJCV.pdf"></iframe></div>
+</div>
+
+<div class="doc">
+<div class="doc-info">
+<div><h3>03. Resultados y concentración de datos</h3><p>Libro de Excel con información de los equipos y resultados.</p></div>
+<a class="download" href="documentos/PIA_Resultados_AJCV%20.xlsx" download>DESCARGAR EXCEL ↓</a>
+</div>
+<div class="preview"><iframe title="Resultados" src="https://docs.google.com/gview?embedded=1&url=https://raw.githubusercontent.com/ancelj12-del/Copa-Tigres-Voleibol-UANL-2026/main/documentos/PIA_Resultados_AJCV%20.xlsx"></iframe></div>
+</div>
+
+<div class="doc">
+<div class="doc-info">
+<div><h3>04. Constancias de participación</h3><p>Archivo Word con las 64 constancias de los participantes.</p></div>
+<a class="download" href="documentos/Constancias_Participacion_AJCV.docx" download>DESCARGAR WORD ↓</a>
+</div>
+<div class="preview"><iframe title="Constancias" src="https://docs.google.com/gview?embedded=1&url=https://raw.githubusercontent.com/ancelj12-del/Copa-Tigres-Voleibol-UANL-2026/main/documentos/Constancias_Participacion_AJCV.docx"></iframe></div>
+</div>
+
+<div class="downloads-extra">
+<h3>Documentos utilizados para elaborar las constancias</h3>
+<p>Archivos complementarios disponibles únicamente para descarga.</p>
+<a href="documentos/carta%20modelo.docx" download>↓ Carta modelo (Word)</a>
+<a href="documentos/BaseDatosEvento.docx" download>↓ Base de datos del evento (Word)</a>
+</div>
+</section>
+
+<footer>
+<strong>COPA TIGRES DE VOLEIBOL UANL 2026</strong>
+<p>Universidad Autónoma de Nuevo León · Facultad de Organización Deportiva</p>
+<p>Proyecto académico de difusión deportiva · AJCV</p>
+</footer>
+</body>
+</html>
+
